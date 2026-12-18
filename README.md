@@ -77,4 +77,4 @@ gradle assembleRelease
 
 ## 许可
 
-Anti-Capitalist Software License v1.4 — https://anticapitalist.software/
+MIT
